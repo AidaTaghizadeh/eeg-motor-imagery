@@ -1,0 +1,16 @@
+# Default configuration for preprocessing & features
+sampling_rate: 128
+bandpass:
+  l_freq: 7.0
+  h_freq: 30.0
+notch: 60.0
+reference: average
+
+window_sec: 2.0
+step_sec: 1.0
+
+bands:
+  delta: [0.5, 4.0]
+  theta: [4.0, 8.0]
+  alpha: [8.0, 12.0]
+  beta:  [15.0, 30.0]
